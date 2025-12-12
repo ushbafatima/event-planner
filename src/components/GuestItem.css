@@ -1,0 +1,241 @@
+/* GuestItem Component Styles - Dark Theme */
+
+.guest-item {
+  padding: 1rem;
+  border-left-width: 4px;
+  border-left-style: solid;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.guest-item.confirmed {
+  background-color: #1a2e1f;
+  border-color: #22c55e;
+  border-left-color: #22c55e;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+.guest-item.unconfirmed {
+  background-color: #1a2332;
+  border-color: #4a5568;
+  border-left-color: #4a5568;
+  box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+}
+
+.guest-item.editing {
+  border-left-color: #60a5fa;
+  align-items: center;
+}
+
+.guest-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.guest-name {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.guest-email {
+  font-size: 0.875rem;
+  color: #a0aec0;
+  display: flex;
+  align-items: center;
+}
+
+.guest-rsvp-status {
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+  font-style: italic;
+  color: #718096;
+}
+
+.rsvp-responded {
+  color: #60a5fa;
+  font-weight: 500;
+}
+
+.rsvp-waiting {
+  color: #f56565;
+  font-weight: 500;
+}
+
+.guest-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+  justify-content: flex-end;
+}
+
+.guest-actions button {
+  display: flex;
+  align-items: center;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  transition: all 0.15s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.rsvp-button.responded {
+  background-color: rgba(96, 165, 250, 0.2);
+  color: #93c5fd;
+  border: 1px solid rgba(96, 165, 250, 0.3);
+}
+
+.rsvp-button.responded:hover {
+  background-color: rgba(96, 165, 250, 0.3);
+  border-color: rgba(96, 165, 250, 0.5);
+}
+
+.rsvp-button.waiting {
+  background-color: rgba(245, 101, 101, 0.2);
+  color: #fca5a5;
+  border: 1px solid rgba(245, 101, 101, 0.3);
+}
+
+.rsvp-button.waiting:hover {
+  background-color: rgba(245, 101, 101, 0.3);
+  border-color: rgba(245, 101, 101, 0.5);
+}
+
+.edit-button {
+  padding: 0.5rem;
+  background-color: #2d3748;
+  color: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.edit-button:hover {
+  background-color: #4a5568;
+}
+
+.remove-button {
+  padding: 0.5rem;
+  background-color: rgba(245, 101, 101, 0.2);
+  color: #fca5a5;
+  border-radius: 9999px;
+}
+
+.remove-button:hover {
+  background-color: rgba(245, 101, 101, 0.3);
+}
+
+/* Edit Mode Styles */
+.edit-mode {
+  padding: 1rem;
+  border-left-width: 4px;
+  border-left-color: #60a5fa;
+  border-left-style: solid;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.edit-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #2d3748;
+  border-radius: 0.25rem;
+  background-color: #0f1724;
+  color: #e5e7eb;
+}
+
+.edit-input:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.3);
+  border-color: #60a5fa;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.save-button {
+  padding: 0.5rem;
+  background-color: #60a5fa;
+  color: #ffffff;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.save-button:hover {
+  background-color: #3b82f6;
+}
+
+.cancel-button {
+  padding: 0.5rem;
+  background-color: #4a5568;
+  color: #ffffff;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.cancel-button:hover {
+  background-color: #718096;
+}
+
+@media (min-width: 640px) {
+  .edit-mode {
+    flex-direction: row;
+    gap: 0;
+  }
+
+  .edit-inputs {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .edit-input {
+    width: 33.333333%;
+  }
+
+  .edit-actions {
+    width: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .guest-item {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .guest-info {
+    gap: 0;
+    margin-bottom: 0;
+  }
+
+  .guest-actions {
+    margin-top: 0;
+  }
+}

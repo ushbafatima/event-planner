@@ -1,0 +1,92 @@
+/* HeroSection Component Styles - GitHub Desktop Style */
+
+.hero-section {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #0d4a3a 0%, #0a2e3d 50%, #0a1628 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 50%, #0d4a3a4d 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(10, 46, 61, 0.3) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-content {
+  text-align: left;
+  color: #ffffff;
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: 3.75rem;
+  font-weight: 700;
+  margin-bottom: 5rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.hero-description {
+  font-size: 1.25rem;
+  margin-bottom: 2.5rem;
+  font-weight: 400;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.hero-button {
+  background-color: #ffffff;
+  color: #0a1628;
+  font-weight: 600;
+  padding: 1rem 2.5rem;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  transition: all 0.2s ease;
+  transform: scale(1);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hero-button:hover {
+  background-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.hero-button:active {
+  transform: translateY(0);
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 5rem;
+  }
+
+  .hero-description {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-title {
+    font-size: 6rem;
+  }
+}
